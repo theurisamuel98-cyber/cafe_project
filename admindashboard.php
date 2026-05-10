@@ -1,0 +1,133 @@
+<?php
+session_start();
+if(!isset($_SESSION['admin']))
+{
+   header("location:login.php");
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon"href="images/logo.png"/>
+<title></title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="jquery/jquery.js"></script>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="styles.css">
+<script src="js/bootstrap.min.js"></script>
+<script>
+$(document).ready(function(){
+    $('.navbar .dropdown').hover(function() {
+      $(this).find('.dropdown-menu').first().stop(true, true).slideDown(900);
+    }, function() {
+      $(this).find('.dropdown-menu').first().stop(true, true).slideUp(900)
+    });
+});
+
+</script>
+</head>
+<body>
+<div class="container">
+<div class="row">
+<div class="row" align="center">
+<p><h2><font color="#000066">SUNRISE HOTEL <br>
+ONLINE FOOD ORDERING SYSTEM </font></h2></p>
+<h3 id=motto>
+Order at your convinience
+</h3>
+</div>
+  <div align="center">
+     <div class="container1">
+	   <div class="row">
+	        <div class="col-md-10">
+				    <a href="#">Outlets</a>
+					<a href="#">Our delicacies</a>
+					<a href="#">Social media</a>
+					<a href="login.php">Signup</a>
+					<a href="aboutus.php">About us</a> 
+					<a href="index.php">Home</a>
+			</div>
+			<div class="col-md-2">
+			   <div id="logout">
+			    <form role="form" action="logout.php" method="post">
+		     <div class="form-group">
+       <button type="submit" name="logout" class="btn btn-danger">Logout&nbsp;<span class="glyphicon     glyphicon-user">                   </span></button>
+                 </div>
+                 </form>
+			   </div>
+			</div>
+	      
+	   </div>
+  
+          
+     </div>
+  </div>
+ 
+</div>
+<div class="row top-buffer2">
+      
+	  
+	  
+	  <div class="col-sm-6">
+	  <div id="wrapper" align="center">
+	   <p><font color="#003399">ADMIN PANEL</font></p>
+	  <form role="form">
+	         <div class="form-group">
+              <a href="admindashboard.php" id="admlinks"><p id="navigate">FILL ORDER&nbsp;</p></a>
+            </div>
+		   <div class="form-group">
+		<a href="#" id="admlinks"><p id="navigate">SEARCH ORDER&nbsp;</p></a>
+           </div>
+		    <div class="form-group">
+           <a href="#" id="admlinks"><p id="navigate">DELETE ORDERT&nbsp;</p></a>
+           </div>
+		    <div class="form-group">
+           <a href="#" id="admlinks"><p id="navigate">ALL ORDERS REPORT&nbsp;</p></a>
+           </div>
+           </form>
+	  </div>	 
+  </div>
+  
+    <div class="col-sm-6">
+	 <div id="wrapper" align="center">
+	  <p><font color="#003399">ALL ORDERS REPORT</font></p>
+	<form role="form" action="admindisplayreport.php" method="post">
+    <button type="submit" name="displayreport" class="btn btn-primary">VIEW REPORT</button>
+	 </form>
+	 </div>  
+ </div>
+	  
+	  
+  
+  
+  </div>
+       
+  <div class="row footer top-buffer">
+      <div class="footer-section">
+	    <div class="col-sm-4 text-center">
+	     
+		
+		 <p></span></p>
+	    </div>
+		<div class="col-sm-4 text-center">
+	     <p><h4>Important Links</h4></p>
+		 <p><a href="index.php">Home</a></p>
+		 <p><a href="aboutus.php">Aboutus</a></p>
+		 <p><a href="login.php">Access Your Account</a></p>
+	    </div>
+		<div class="col-sm-4 text-center">
+	    
+		 
+	    </div>
+	  </div>
+  </div>
+   <div class="row">
+   <hr/> 
+      <div class="copyright text-center">
+	  <p> |&copy;&nbsp;2020&nbsp;|Designed by Alex Turee&nbsp;|&nbsp;email:turerealex8@gmail.com&nbsp;|phone:07786567897|</p>
+      </div>
+   </div> 
+ </div>
+</body>
+</html>
